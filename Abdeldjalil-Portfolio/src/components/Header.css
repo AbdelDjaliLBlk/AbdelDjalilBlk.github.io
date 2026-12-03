@@ -1,0 +1,197 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:auto;
+  overflow-x:clip;
+}
+
+body{
+  margin:0;
+  padding-bottom:32px;
+  min-height:100vh;
+  background: radial-gradient(
+    circle at center,
+    #ffffff 0%,
+    #d0d0d0 25%,
+    #9d9d9d 50%,
+    #646464 70%,
+    #292929 90%,
+    #000000 100%
+  );
+}
+
+/* HEADER */
+
+.header{
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index:1000;
+    width: 85%;
+    padding: 14px 30px;
+
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+
+    border-radius: 30px;
+    border:1px solid rgba(255,255,255,0.1);
+
+    background: rgba(20,20,20,0.4);
+    backdrop-filter: blur(12px);
+
+    transition: 0.4s;
+}
+
+.logo{
+    justify-self:start;
+    color:#ddd;
+    letter-spacing:2px;
+    font-size:20px;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.navigation{
+    justify-self:center;
+}
+
+/* Scroll Effect */
+
+.header.scroll{
+    background: rgba(15,15,15,0.75);
+    backdrop-filter: blur(16px);
+}
+
+/* LINKS */
+
+.header ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.links{
+    justify-content:center;
+}
+
+.links li a{
+    text-decoration:none;
+    color:#ccc;
+    font-size:17px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+/* Hover */
+
+.links li a:hover{
+    color:#777777;
+    text-shadow:0 0 8px rgba(119,119,119,0.7);
+}
+
+/* ICONS */
+
+.icons{
+    display:flex;
+    gap:18px;
+    justify-self:end;
+}
+
+.icons li{
+    font-size:22px;
+    transition:0.3s;
+}
+
+.icons li a{
+    text-decoration:none;
+    color:#ccc;
+}
+
+.icons li a:hover{
+    color:#777777;
+    transform:scale(1.15);
+    text-shadow:0 0 8px rgba(119,119,119,0.8);
+}
+
+#hero,
+#about,
+#project,
+#serv,
+#contact{
+    scroll-margin-top:140px;
+}
+
+@media (max-width: 760px){
+    .header{
+        padding:12px 20px;
+    }
+
+    .header ul.links{
+        gap:14px;
+    }
+
+    .links li a{
+        font-size:14px;
+    }
+
+    .header .icons{
+        display:none;
+    }
+}
+
+@media (max-width: 560px){
+    .header{
+        top:10px;
+        width:calc(100% - 20px);
+        display:flex;
+        flex-direction:column;
+        gap:8px;
+        padding:10px 12px;
+        border-radius:20px;
+    }
+
+    .logo{
+        font-size:17px;
+    }
+
+    .header ul.links{
+        gap:clamp(7px, 2.2vw, 12px);
+    }
+
+    .links li a{
+        font-size:clamp(11px, 3vw, 14px);
+    }
+
+    #hero,
+    #about,
+    #project,
+    #serv,
+    #contact{
+        scroll-margin-top:120px;
+    }
+}
+
+.scroll-reveal{
+    opacity:0;
+    transform:translateY(24px);
+    transition:opacity .55s ease, transform .55s cubic-bezier(.2,.7,.2,1);
+}
+
+.scroll-reveal.is-visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce){
+    .scroll-reveal{
+        opacity:1;
+        transform:none;
+        transition:none;
+    }
+}
