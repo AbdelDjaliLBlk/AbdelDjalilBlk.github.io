@@ -1,7 +1,6 @@
 # Abdeldjalil Belkasmi - Portfolio
 
 Personal portfolio built with React 19 and Vite 7.
-
 Sections: Hero (click the avatar: it flips in 3D to the samurai), About + skills marquee, AI Projects, AI Services, Contact form, Footer.
 
 ## Run it
