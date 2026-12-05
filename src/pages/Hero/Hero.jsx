@@ -45,12 +45,8 @@ export default function Hero() {
         </div>
 
         <div className="buttn">
-          <a
-            href="https://drive.google.com/uc?export=download&id=1dt3W7UrptMpVzgW-RCBhz1t7q7RyDu2S"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Download CV
+          <a href={`${base}CV_Belkasmi_Abdeldjalil.pdf`} download>
+        Download CV
           </a>
           <a href="#project">View My Work</a>
         </div>
