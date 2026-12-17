@@ -34,7 +34,6 @@ function Header() {
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
-
             <ul className="icons">
                 <li><a href="https://github.com/AbdelDjalilBlk" target="_blank" rel="noopener noreferrer">
                     <FontAwesomeIcon icon={faGithub} />
