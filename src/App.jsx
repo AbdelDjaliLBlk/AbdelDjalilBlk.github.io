@@ -81,10 +81,8 @@ function App() {
           frameId = 0
         }
       }
-
       frameId = window.requestAnimationFrame(animate)
     }
-
     document.addEventListener("click", handleAnchorClick)
     window.addEventListener("wheel", stopScroll, { passive: true })
     window.addEventListener("touchstart", stopScroll, { passive: true })
@@ -101,7 +99,6 @@ function App() {
   return (
     <>
       <Header />
-
       <Hero />
       <About />
       <Project />
@@ -111,5 +108,4 @@ function App() {
     </>
   )
 }
-
 export default App
