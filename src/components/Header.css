@@ -3,12 +3,10 @@
     padding:0;
     box-sizing:border-box;
 }
-
 html{
   scroll-behavior:auto;
   overflow-x:clip;
 }
-
 body{
   margin:0;
   padding-bottom:32px;
@@ -25,7 +23,6 @@ body{
 }
 
 /* HEADER */
-
 .header{
     position: fixed;
     top: 20px;

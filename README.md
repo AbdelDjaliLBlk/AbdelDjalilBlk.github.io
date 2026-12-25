@@ -1,10 +1,8 @@
 # Abdeldjalil Belkasmi - Portfolio
-
 Personal portfolio built with React 19 and Vite 7.
 Sections: Hero (click the avatar: it flips in 3D to the samurai), About + skills marquee, AI Projects, AI Services, Contact form, Footer.
 
 ## Run it
-
 ```bash
 npm install
 npm run dev        # open the address Vite prints (it ends with /Portfolio11/, see "Base path")
@@ -14,7 +12,6 @@ npm run lint
 ```
 
 ## Base path (important for deployment)
-
 `vite.config.js` has `base: "/Portfolio11/"`. For GitHub Pages this must be `"/<your-repo-name>/"`.
 If you deploy at the root of a domain (Netlify, Vercel, custom domain), use `base: "/"`.
 
