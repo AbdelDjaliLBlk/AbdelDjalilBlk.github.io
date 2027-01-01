@@ -17,7 +17,6 @@ If you deploy at the root of a domain (Netlify, Vercel, custom domain), use `bas
 
 GitHub Pages: `npm run deploy` builds and publishes `dist/` to the `gh-pages` branch.
 
-
 ```js
 github: "https://github.com/AbdelDjalilBlk/your-repo",
 demo: "https://your-demo-url",
@@ -26,5 +25,4 @@ demo: "https://your-demo-url",
 Without `github` the GitHub button opens your GitHub profile. Without `demo` the Live Demo button is hidden.
 
 ## Contact form
-
 The form posts to formsubmit.co with the address set in `Contact.jsx`. The first message triggers an activation email to that inbox: confirm it once and later messages arrive normally.
